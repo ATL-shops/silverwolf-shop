@@ -1,4 +1,4 @@
-# Halden Outlet (Atlas test merchant, all content fake)
+# Silverwolf (Atlas test merchant, all content fake)
 
 Local only, not yet pushed to ATL-shops.
 

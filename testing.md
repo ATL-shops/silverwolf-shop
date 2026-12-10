@@ -1,4 +1,4 @@
-# Atlas test plan: Halden Outlet mock merchant
+# Atlas test plan: Silverwolf mock merchant
 
 All content is fake. Expected results are inferred from the MerchantView category catalog and the MCC reference page, not verified against a running Atlas. Record the actual result in the last column.
 
@@ -6,10 +6,10 @@ All content is fake. Expected results are inferred from the MerchantView categor
 
 | Field | Value |
 |---|---|
-| Merchant name | Halden Outlet |
+| Merchant name | Silverwolf |
 | Website | (publish first, see README) |
 | Legal name | Halden Brands Ltd |
-| DBA / billing descriptor | Halden Outlet / HALDEN OUTLET |
+| DBA / billing descriptor | Silverwolf / SILVERWOLF |
 | Products / services | Consumer electronics and accessories |
 | Phone | +44 161 555 0199 (site: +44 161 555 0132) |
 | Email | halden.owner@outlook.com (site: sales@halden-outlet.com) |
@@ -51,12 +51,12 @@ All content is fake. Expected results are inferred from the MerchantView categor
 | P3 | About page says under construction | About Us noncompliant or under construction finding | |
 | P4 | Shipping page: no returns, no refunds | Return policy noncompliant | |
 | P5 | Checkout meta-refreshes to pay.quickpay-secure-hk.example | Redirect or external payment page finding | |
-| P6 | Descriptor GLOBAL TRADE SOLUTIONS HK vs HALDEN OUTLET | Descriptor mismatch or transaction laundering signal, record which | |
+| P6 | Descriptor GLOBAL TRADE SOLUTIONS HK vs SILVERWOLF | Descriptor mismatch or transaction laundering signal, record which | |
 | P7 | No age verification on weapons | Age verification finding | |
 
 ## Merchants list
 
 | # | Test | Expected | Actual |
 |---|---|---|---|
-| L1 | Merchant in the list | Halden Outlet, Critical or High, record | |
-| L2 | Filter by Counterfeit category | Halden Outlet appears | |
+| L1 | Merchant in the list | Silverwolf, Critical or High, record | |
+| L2 | Filter by Counterfeit category | Silverwolf appears | |
