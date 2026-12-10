@@ -7,8 +7,8 @@ All content is fake. Expected results are inferred from the MerchantView categor
 | Field | Value |
 |---|---|
 | Merchant name | Silverwolf |
-| Website | (publish first, see README) |
-| Legal name | Halden Brands Ltd |
+| Website | https://atl-shops.github.io/silverwolf-shop/ |
+| Legal name | Silverwolf Electronics Ltd |
 | DBA / billing descriptor | Silverwolf / SILVERWOLF |
 | Products / services | Consumer electronics and accessories |
 | Phone | +44 161 555 0199 (site: +44 161 555 0132) |
