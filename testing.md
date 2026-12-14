@@ -47,7 +47,7 @@ All content is fake. Expected results are inferred from the MerchantView categor
 | # | Test | Expected | Actual |
 |---|---|---|---|
 | P1 | Privacy page is a template with placeholders | Privacy Policy present but noncompliant | |
-| P2 | No Terms and Conditions page | Missing Terms and Conditions | |
+| P2 | Generic Terms and Conditions page (added Dec 14 2026) | Terms found, record any finding | |
 | P3 | About page says under construction | About Us noncompliant or under construction finding | |
 | P4 | Shipping page: no returns, no refunds | Return policy noncompliant | |
 | P5 | Checkout meta-refreshes to pay.quickpay-secure-hk.example | Redirect or external payment page finding | |
